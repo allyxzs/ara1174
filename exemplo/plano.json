@@ -1,0 +1,8 @@
+{
+  "goal": "Walk to the park gate",
+  "weeks": 10,
+  "start_level": 10,
+  "target_level": 30,
+  "sessions_per_week": 3,
+  "unit": "minutes"
+}
